@@ -1,0 +1,23 @@
+# Scratch files — never commit your working notes
+working/
+
+# Python generates these automatically — they're clutter, not code
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments — each developer has their own
+venv/
+.venv/
+
+# Secrets — never commit credentials
+.env
+.env.*
+*.key
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Claude Code user-specific settings
+.claude/settings.local.json
