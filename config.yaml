@@ -1,0 +1,8 @@
+project:
+  name: "AI Analyst"
+  version: "0.1"
+
+paths:
+  data: "data/"
+  outputs: "outputs/"
+  charts: "outputs/charts"
